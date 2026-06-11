@@ -1,0 +1,40 @@
+arielaprielyullah@fedora:~/Documents/panorama-tour$ npm run dev
+
+> panorama-tour@0.0.0 dev
+> vite
+
+
+  VITE v8.0.15  ready in 519 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+10:43:20 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+     ╭─[ src/components/PanoramaViewer.jsx:393:2 ]
+     │
+ 393 │ }}
+     │  ┬  
+     │  ╰── 
+─────╯
+
+  Plugin: vite:oxc
+  File: /home/arielaprielyullah/Documents/panorama-tour/src/components/PanoramaViewer.jsx
+      at transformWithOxc (file:///home/arielaprielyullah/Documents/panorama-tour/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///home/arielaprielyullah/Documents/panorama-tour/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///home/arielaprielyullah/Documents/panorama-tour/node_modules/vite/dist/node/chunks/node.js:30369:51)
+      at async loadAndTransform (file:///home/arielaprielyullah/Documents/panorama-tour/node_modules/vite/dist/node/chunks/node.js:24628:26)
+10:43:20 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+     ╭─[ src/components/PanoramaViewer.jsx:393:2 ]
+     │
+ 393 │ }}
+     │  ┬  
+     │  ╰── 
+─────╯
+
+  Plugin: vite:oxc
+  File: /home/arielaprielyullah/Documents/panorama-tour/src/components/PanoramaViewer.jsx
+
